@@ -40,6 +40,6 @@ These are the different media modes supported by the Xtream Codes API when obtai
 
 A special parameter `epg_shift` is available if a user's timezone doesn't quite fit with the provider's when obtaining the information regarding TV Catchup.
 
-**Endpoint**: ``http://mikkm.xyz/android/androidApi.php?url=http://abcd.xyz:port/&mode=timeshift?epg_shift=x&username=xxxx&password=xxxx`
+**Endpoint**: `http://mikkm.xyz/android/androidApi.php?url=http://abcd.xyz:port/&mode=timeshift?epg_shift=x&username=xxxx&password=xxxx`
 
 Where `epg_shift` is an integer value in hours between the provider and the user timezone. (Ideally between -12 and 12)
